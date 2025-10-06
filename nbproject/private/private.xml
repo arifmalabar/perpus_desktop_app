@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/home/arif/NetBeansProjects/perpus_app/src/perpus_app/Perpus_app.java</file>
+            <file>file:/home/arif/NetBeansProjects/perpus_app/src/perpus_app/config/ConnectDB.java</file>
+            <file>file:/home/arif/NetBeansProjects/perpus_app/src/perpus_app/controller/Book.java</file>
+            <file>file:/home/arif/NetBeansProjects/perpus_app/src/perpus_app/controller/Member.java</file>
+            <file>file:/home/arif/NetBeansProjects/perpus_app/src/perpus_app/controller/Staff.java</file>
+            <file>file:/home/arif/NetBeansProjects/perpus_app/src/perpus_app/model/BookTableModel.java</file>
+            <file>file:/home/arif/NetBeansProjects/perpus_app/src/perpus_app/model/MemberTableModel.java</file>
+            <file>file:/home/arif/NetBeansProjects/perpus_app/src/perpus_app/view/MainGUI.java</file>
+            <file>file:/home/arif/NetBeansProjects/perpus_app/src/perpus_app/view/LoginGUI.java</file>
+            <file>file:/home/arif/NetBeansProjects/perpus_app/src/perpus_app/controller/Rack.java</file>
+            <file>file:/home/arif/NetBeansProjects/perpus_app/src/perpus_app/controller/Category.java</file>
+            <file>file:/home/arif/NetBeansProjects/perpus_app/src/perpus_app/view/rack/RackForm.java</file>
+            <file>file:/home/arif/NetBeansProjects/perpus_app/src/perpus_app/view/category/CategoryForm.java</file>
+            <file>file:/home/arif/NetBeansProjects/perpus_app/src/perpus_app/view/member/MemberForm.java</file>
+            <file>file:/home/arif/NetBeansProjects/perpus_app/src/perpus_app/view/borrow/BorrowForm.java</file>
+            <file>file:/home/arif/NetBeansProjects/perpus_app/src/perpus_app/view/book/BookForm.java</file>
+            <file>file:/home/arif/NetBeansProjects/perpus_app/src/perpus_app/model/CategoryTableModel.java</file>
+            <file>file:/home/arif/NetBeansProjects/perpus_app/src/perpus_app/model/BaseModel.java</file>
+            <file>file:/home/arif/NetBeansProjects/perpus_app/src/perpus_app/model/RackTableModel.java</file>
+        </group>
+    </open-files>
+</project-private>
